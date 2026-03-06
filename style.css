@@ -1,0 +1,17 @@
+/* style.css */
+
+body {
+  background-color: black;
+  color: red;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: sans-serif;
+}
+
+h1 {
+  font-size: 4rem;
+  text-transform: capitalize;
+}
